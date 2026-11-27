@@ -1,0 +1,13 @@
+version: 1
+author: "MD87"
+language: "Janet"
+dockerfile: "Dockerfile"
+code: "/code"
+workdir: "/code"
+runonce: "mkdir -p build && janet -c %zeroday%.janet build/%zeroday%.jimage"
+cmd: "janet -i build/%zeroday%.jimage"
+daypath: "%zeroday%.janet"
+inputfile: "inputs/%zeroday%.txt"
+answerfile: "answers/%zeroday%.txt"
+common:
+  - "lib/*.janet"
